@@ -1,0 +1,7 @@
+!data/
+data/variable_f_cells/**/*.h5
+.venv/
+arm64/
+x86_64/
+__pycache__/
+.ipynb_checkpoints/

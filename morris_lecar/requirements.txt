@@ -1,0 +1,7 @@
+neuron
+numpy
+scipy
+matplotlib
+ipykernel
+ipywidgets
+h5py
